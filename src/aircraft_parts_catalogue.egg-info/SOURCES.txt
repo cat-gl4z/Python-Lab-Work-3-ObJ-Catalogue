@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/aircraft_parts_catalogue.egg-info/PKG-INFO
+src/aircraft_parts_catalogue.egg-info/SOURCES.txt
+src/aircraft_parts_catalogue.egg-info/dependency_links.txt
+src/aircraft_parts_catalogue.egg-info/requires.txt
+src/aircraft_parts_catalogue.egg-info/top_level.txt
+src/catalogue/__init__.py
+src/catalogue/catalogue.py
+src/catalogue/dataclass_main.py
+src/catalogue/errors.py
+src/catalogue/storage.py
+src/catalogue/views.py

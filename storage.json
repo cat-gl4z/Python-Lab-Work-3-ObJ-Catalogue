@@ -1,0 +1,35 @@
+{
+    "format_version": 2,
+    "items": [
+        {
+            "ids": "PART-001",
+            "name": "Turbine Blade",
+            "category": "Engine",
+            "year": 2024,
+            "maker": "AeroTech",
+            "SerialNumb": "AT-TB-204",
+            "condition": 85,
+            "misc": "Minor surface scratches"
+        },
+        {
+            "ids": "PART-002",
+            "name": "Landing Gear",
+            "category": "Chassis",
+            "year": 2023,
+            "maker": "SkyWorks",
+            "SerialNumb": "SW-LG-101",
+            "condition": 92,
+            "misc": "Last inspection: 2026"
+        },
+        {
+            "ids": "PART-003",
+            "name": "Fuel Pump",
+            "category": "Engine",
+            "year": 2022,
+            "maker": "AeroTech",
+            "SerialNumb": "AT-FP-305",
+            "condition": 76,
+            "misc": ""
+        }
+    ]
+}
